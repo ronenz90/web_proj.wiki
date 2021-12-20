@@ -1,4 +1,4 @@
-1. fronted + backend – **נוי **
+1. fronted + backend – **נוי**
 
 2. tls+ קובץ קונפיגורציה- **אוהד**
 
